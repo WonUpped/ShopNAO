@@ -1,6 +1,8 @@
 Welcome to ShopNAO - a simple amazon-style shopping interface. Our react-based frontend populates itself using your mongodb! 
 
-Made by: WonUpped, XiHeng15, definitelynotcris, PlantEnjoyr, AmazingZeop, kozmazter
+This is WonUpped's clone of the original ShopNAO.
+
+ShopNAO was originally made by: WonUpped, XiHeng15, definitelynotcris, PlantEnjoyr, AmazingZeop, kozmazter
 
 Modules used:
 
